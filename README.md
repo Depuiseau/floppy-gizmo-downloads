@@ -4,6 +4,6 @@ Unuseful tool #1. Hover and the arrows perk up. Finally, a coworker who’s happ
 
 **Free Windows beta (Maya 2025–2027)**
 
-- **0.4.106** · [Installer](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/download/v0.4.106-windows-beta.1/Floppy-Gizmo-Maya-2025-2027-Installer.zip) · [Manual plug-ins (.mll)](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/download/v0.4.106-windows-beta.1/Floppy-Gizmo-Maya-2025-2027-Manual.zip)
+- **0.4.107** · [Installer](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/download/v0.4.107-windows-beta.1/Floppy-Gizmo-Maya-2025-2027-Installer.zip) · [Manual plug-ins (.mll)](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/download/v0.4.107-windows-beta.1/Floppy-Gizmo-Maya-2025-2027-Manual.zip)
 
-[Release notes](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/tag/v0.4.106-windows-beta.1) · [Broke it? Send me a clip.](https://github.com/Depuiseau/floppy-gizmo-downloads/issues/new)
+[Release notes](https://github.com/Depuiseau/floppy-gizmo-downloads/releases/tag/v0.4.107-windows-beta.1) · [Broke it? Send me a clip.](https://github.com/Depuiseau/floppy-gizmo-downloads/issues/new)
